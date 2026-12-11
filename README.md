@@ -33,6 +33,7 @@ The dataset contains 1,000 retail transactions with customer demographics and pr
 | Price per Unit | Price of each unit | Whole Number |
 | Total Amount | Total transaction value | Whole Number |
 
+
 **Business Rule:**
 
 `Total Amount = Quantity × Price per Unit`
@@ -47,6 +48,7 @@ The initial dataset was examined to understand its structure, data types, comple
 
 
 | Validation Check | Result |
+|---|---:|
 | Total Records | 1,000 |
 | Missing Values | 0 |
 | Duplicate Rows | 0 |
@@ -94,6 +96,7 @@ A PivotTable was created to analyze total revenue by product category.
 **Revenue by Product Category**
 
 | Product Category | Total Revenue |
+|---|---:|
 | Electronics | 156,905 |
 | Clothing | 155,580 |
 | Beauty | 143,515 |
@@ -160,6 +163,7 @@ SQL queries were developed to answer business questions and extract meaningful i
 The project includes 36 SQL queries covering the following concepts:
 
 | SQL Concept | Application |
+|---|---|
 | SELECT | Retrieve all or specific columns |
 | DISTINCT | Identify unique values |
 | COUNT() | Count records and transactions |
@@ -200,6 +204,7 @@ The SQL scripts cover:
 Based on the initial Excel analysis:
 
 | Business Metric | Result |
+|---|---:|
 | Total Transactions | 1,000 |
 | Unique Customers | 1,000 |
 | Total Revenue | 456,000 |
